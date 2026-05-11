@@ -17,14 +17,14 @@ Click any link below to open directly in your browser — no installation requir
 |-------|-------------|---------------|
 | GAT-DenseNet | Graph Attention Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1bwrGMx-n5snk54RcmduHhnUDtfnFHiVI) |
 | GCN-DenseNet | Graph Convolutional Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1qHhs03fYs0zTD5-bj2keONpUeQDjygp7) |
-| SGN-DenseNet | Spatial Graph Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1OvViKRiitpMkysZmJM7CeAuWNejwIb96) |
+| SGN-DenseNet | Spatial Graph Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1OwViKRiitpMkysZmJM7CeAuWNejwIb96) |
 | LGCN-DenseNet | Local Graph Conv Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1tioFoiXZUOWvH-qB8DcD22wpRZh4yZMV) |
 
 ### MRI Models (F0–F3, 4-class)
 
 | Model | Description | Open in Colab |
 |-------|-------------|---------------|
-| GAT-DenseNet | Graph Attention Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1pHgX3n9pbivhHggD14a_aCH0uk7ySukm) |
+| GAT-DenseNet | Graph Attention Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1pHgX3n9pbivhHggDi4a_aCH0uk7ySukm) |
 | GCN-DenseNet | Graph Convolutional Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1JJVZ6LMdsD4nxrhd-5mG7I4DBjJJum7M) |
 | SGN-DenseNet | Spatial Graph Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/1KfvODgWPllZElrv7jIZbG5VXoU5jVDAp) |
 | LGCN-DenseNet | Local Graph Conv Network + DenseNet-121 | [▶ Open Notebook](https://colab.research.google.com/drive/18V2SK_pnZkuhedK5Rz2wq3O7s4jSBpBd) |
